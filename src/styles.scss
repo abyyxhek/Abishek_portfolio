@@ -16,3 +16,30 @@
 @import "./sass/sections/contact";
 @import "./sass/sections/hero";
 @import "./sass/sections/projects";
+
+#contact i {
+  margin-right: 8px;
+  color: #02467a;
+}
+
+#contact a:hover {
+  text-decoration: underline;
+}
+.contact-icons {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+.contact-icons a {
+  color: #000000; /* BLACK ICONS */
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.contact-icons a:hover {
+  color: #333333; /* Slight dark grey on hover */
+  transform: translateY(-4px);
+}
+.contact-icons i {
+  font-size: 24px;
+}
